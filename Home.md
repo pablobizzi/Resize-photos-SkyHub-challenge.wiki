@@ -21,6 +21,13 @@ We are interested in your solution considering:
 3. Automated tests;
 4. Execution time.
 
+
+***
+
+I decided to use NodeJS to develop this challenge because I set out to accomplish it in a language that is not in my comfort zone.
+I could have developed in PHP, but I chose to learn NodeJS to develop this challenge.
+Therefore, I believe that I can contribute a lot in the company because there is no comfort zone for me, I love a challenge and the possibility of learning new things.
+
 To execute the server:
 `nodemon server`
 
