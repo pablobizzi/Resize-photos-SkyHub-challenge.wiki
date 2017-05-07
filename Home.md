@@ -20,3 +20,9 @@ We are interested in your solution considering:
 2. Readability;
 3. Automated tests;
 4. Execution time.
+
+To execute the server:
+`nodemon server`
+
+To execute automated test:
+`npm test`
